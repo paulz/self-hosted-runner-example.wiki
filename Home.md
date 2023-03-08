@@ -4,10 +4,14 @@ We have over 4 years experience with this setup, and want to share the knowledge
 
 ## Why self host?
 
-1. **Money.** Save on costs since Mac in the cloud gets expensive quickly
-2. **Fast.** The team gets the whole machine, not sharing it with other customers.
-3. **Debuggable.** You can walk over to the machine and see what's up. Or [[Screen Share]] in.
-4. **Hardware connected.** When your app needs to connect to hardware, such as an iPad connected to a Bluetooth device, this is only possible when self-hosting.
+**Money.** Save on costs since Mac in the cloud gets expensive quickly
+**Fast.** The team gets the whole machine, not sharing it with other customers.
+**Debuggable.** You can walk over to the machine and see what's up. Or [[Screen Share]] in.
+**Hardware connected.** When your app needs to connect to hardware, such as an iPad connected to a Bluetooth device, this is only possible when self-hosting.
+
+## Getting started
+
+
 
 [[Self Hosted Runners]]
 

@@ -1,3 +1,5 @@
+Allows developer to connect remotely to CI to debug it or set it up.
+
 ```
 name: screen share
 

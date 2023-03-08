@@ -3,7 +3,7 @@ Welcome to the BlogArticlesDraft wiki!
 [[Self Hosted Runners]]
 
 ## Workflows
-- Screen Share
+- [[Screen Share]]
 - TestFlight
 - Dependency Update
 - Build and Run Tests

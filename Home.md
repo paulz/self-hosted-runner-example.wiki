@@ -20,8 +20,8 @@ We have over 4 years experience with this setup, and want to share the knowledge
 
 ## Workflows
 - [[Build and Run Tests]]
+- [[TestFlight]]
 - [[Screen Share]]
-- TestFlight
 - Dependency Update
 - Device Test
 - Apple TV Tests

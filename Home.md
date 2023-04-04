@@ -19,10 +19,10 @@ We have over 4 years experience with this setup, and want to share the knowledge
 [[Self Hosted Runners]]
 
 ## Workflows
+- [[Build and Run Tests]]
 - [[Screen Share]]
 - TestFlight
 - Dependency Update
-- Build and Run Tests
 - Device Test
 - Apple TV Tests
 - Reliability Tests

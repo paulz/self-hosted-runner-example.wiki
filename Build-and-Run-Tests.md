@@ -11,15 +11,15 @@ The above example has 3 shell scripts:
 
 Here is details why we need these scripts and how they work
 
-### Resolve Swift Packages Dependencies with one clean retry
+### Resolve Swift Packages Dependencies reliably
 
 `resolve-swift-package-dependencies.zsh` fixes the annoying problem with Xcode when it sometimes fails to resolve package dependencies. Script first tries resolve dependencies from the previous build. If it fails, then it cleans clone folder and retries.
 
-### Try incremental build and if fails retry clean
+### Use fast incremental build and if fails retry clean
 
 `xcbuild-retry-clean.zsh` speeds up workflow by using Xcode incremental build. And if incremental build fails it retries clean build. It takes all arguments and pass them unchanged to xcodebuild
 
-### Test coverage reports
+### Report test coverage
 
 `slather-coverage.zsh` uses [slather gem](https://github.com/SlatherOrg/slather) on CI to
 1. upload coverage report to [coveralls](https://coveralls.io)

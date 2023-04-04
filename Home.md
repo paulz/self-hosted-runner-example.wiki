@@ -22,7 +22,7 @@ We have over 4 years experience with this setup, and want to share the knowledge
 - [[Build and Run Tests]]
 - [[TestFlight]]
 - [[Screen Share]]
-- Dependency Update
+- [[Dependencies Update]]
 - Device Test
 - Apple TV Tests
 - Reliability Tests

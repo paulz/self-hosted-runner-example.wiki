@@ -69,7 +69,7 @@ save this file to `/Library/LaunchDaemons/local.restart.plist` and reboot machin
    1. Xcode without automatic updates
    2. Disable automatic updates for OS and AppStore to allow developers to update when ready.
 
-1. [uhubctl](https://github.com/mvp/uhubctl) - to control impulse pack
+1. [uhubctl](https://github.com/mvp/uhubctl) - to power on/off USB devices via smart USB hub
 ```
     brew tap mvp/uhubctl https://github.com/mvp/uhubctl
     brew install uhubctl

@@ -37,6 +37,8 @@ They should be named: `ipad-runner1` for runner1 and so on, until runner{i}. We 
 
     ./scripts/create-simulators.zsh
 
+Tailor script to your project needs, here is an example: https://gist.github.com/paulz/cdbf346461d360caa98d2b0d807b728c
+
 For example:
 
 ```

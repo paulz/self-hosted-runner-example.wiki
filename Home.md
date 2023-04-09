@@ -27,3 +27,6 @@ We have over 4 years experience with this setup, and want to share the knowledge
 - Apple TV Tests
 - Reliability Tests
 - Update Backend
+
+
+[[Tips and Tricks]]

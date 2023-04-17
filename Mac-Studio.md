@@ -12,7 +12,7 @@
 - start screensaver - Never
 - require password - Never
 
-![lock-screen-settings](https://user-images.githubusercontent.com/59230/223791018-563ab122-c064-4c17-beff-e6d93b96317b.png)
+![lock-screen-settings](https://github.com/paulz/self-hosted-runner-example/wiki/images/lock-screen-settings.png)
 
 
 ### Screen Share

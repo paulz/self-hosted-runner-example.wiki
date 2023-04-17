@@ -1,0 +1,8 @@
+2023-04-10T06:38:08.4229290Z ##[group]Run scheme_list=$(xcodebuild -list -json | tr -d "\n")
+2023-04-10T06:38:08.4229920Z [36;1mscheme_list=$(xcodebuild -list -json | tr -d "\n")[0m
+2023-04-10T06:38:08.4231350Z [36;1mdefault=$(echo $scheme_list | ruby -e "require 'json'; puts JSON.parse(STDIN.gets)['project']['targets'][0]")[0m
+2023-04-10T06:38:08.4231860Z [36;1mecho $default | cat >default[0m
+2023-04-10T06:38:08.4232220Z [36;1mecho Using default scheme: $default[0m
+2023-04-10T06:38:08.4460950Z shell: /bin/bash -e {0}
+2023-04-10T06:38:08.4461530Z ##[endgroup]
+2023-04-10T06:38:16.4551530Z Using default scheme: MyApp

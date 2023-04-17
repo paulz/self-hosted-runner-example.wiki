@@ -1,0 +1,35 @@
+2023-04-10T06:38:57.0356840Z ##[group]Run # xcrun xctrace returns via stderr, not the expected stdout (see https://developer.apple.com/forums/thread/663959)
+2023-04-10T06:38:57.0357830Z [36;1m# xcrun xctrace returns via stderr, not the expected stdout (see https://developer.apple.com/forums/thread/663959)[0m
+2023-04-10T06:38:57.0358310Z [36;1mdevice=`xcrun xctrace list devices 2>&1 | grep -oE 'iPhone.*?[^\(]+' | head -1 | awk '{$1=$1;print}' | sed -e "s/ Simulator$//"`[0m
+2023-04-10T06:38:57.0358710Z [36;1mif [ $scheme = default ]; then scheme=$(cat default); fi[0m
+2023-04-10T06:38:57.0359210Z [36;1mif [ "`ls -A | grep -i \\.xcworkspace\$`" ]; then filetype_parameter="workspace" && file_to_build="`ls -A | grep -i \\.xcworkspace\$`"; else filetype_parameter="project" && file_to_build="`ls -A | grep -i \\.xcodeproj\$`"; fi[0m
+2023-04-10T06:38:57.0359720Z [36;1mfile_to_build=`echo $file_to_build | awk '{$1=$1;print}'`[0m
+2023-04-10T06:38:57.0360260Z [36;1mxcodebuild test-without-building -scheme "$scheme" -"$filetype_parameter" "$file_to_build" -destination "platform=$platform,name=$device"[0m
+2023-04-10T06:38:57.0751240Z shell: /bin/bash -e {0}
+2023-04-10T06:38:57.0751790Z env:
+2023-04-10T06:38:57.0752110Z   scheme: default
+2023-04-10T06:38:57.0752450Z   platform: iOS Simulator
+2023-04-10T06:38:57.0752740Z ##[endgroup]
+2023-04-10T06:39:01.8757630Z Command line invocation:
+2023-04-10T06:39:01.8884260Z     /Applications/Xcode_14.2.app/Contents/Developer/usr/bin/xcodebuild test-without-building -scheme MyApp -project MyApp.xcodeproj -destination "platform=iOS Simulator,name=iPhone 11"
+2023-04-10T06:39:01.9017770Z 
+2023-04-10T06:39:01.9121900Z User defaults from command line:
+2023-04-10T06:39:01.9233230Z     IDEPackageSupportUseBuiltinSCM = YES
+2023-04-10T06:39:01.9310160Z 
+2023-04-10T06:52:26.8400800Z 2023-04-10 06:52:26.775 xcodebuild[2643:13138] [MT] IDETestOperationsObserverDebug: 802.423 elapsed -- Testing started completed.
+2023-04-10T06:52:26.8402920Z 2023-04-10 06:52:26.775 xcodebuild[2643:13138] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2023-04-10T06:52:26.8404540Z 2023-04-10 06:52:26.776 xcodebuild[2643:13138] [MT] IDETestOperationsObserverDebug: 802.425 sec, +802.425 sec -- end
+2023-04-10T06:52:37.2350520Z 
+2023-04-10T06:52:37.2351630Z Test session results, code coverage, and logs:
+2023-04-10T06:52:37.2352730Z 	/Users/runner/Library/Developer/Xcode/DerivedData/MyApp-aobsyihjasnswkhejlzatbezquej/Logs/Test/Test-MyApp-2023.04.10_06-39-04-+0000.xcresult
+2023-04-10T06:52:37.2353110Z 
+2023-04-10T06:52:37.2358680Z Testing failed:
+2023-04-10T06:52:37.2361990Z 	MyAppUITests-Runner (13051) encountered an error (Early unexpected exit, operation never finished bootstrapping - no restart will be attempted. (Underlying Error: Test crashed with signal kill before starting test execution. If you believe this error represents a bug, please attach the result bundle at /Users/runner/Library/Developer/Xcode/DerivedData/MyApp-aobsyihjasnswkhejlzatbezquej/Logs/Test/Test-MyApp-2023.04.10_06-39-04-+0000.xcresult))
+2023-04-10T06:52:42.1693900Z 
+2023-04-10T06:52:42.2115060Z ** TEST EXECUTE FAILED **
+2023-04-10T06:52:42.2115520Z 
+2023-04-10T06:52:43.1241300Z Testing started
+2023-04-10T06:52:43.1267130Z Test suite 'MyAppTests' started on 'Clone 1 of iPhone 11 - MyApp (13052)'
+2023-04-10T06:52:43.1270830Z Test case 'MyAppTests.testExample()' passed on 'Clone 1 of iPhone 11 - MyApp (13052)' (0.003 seconds)
+2023-04-10T06:52:43.1271780Z Test case 'MyAppTests.testPerformanceExample()' passed on 'Clone 1 of iPhone 11 - MyApp (13052)' (0.635 seconds)
+2023-04-10T06:52:43.2144300Z ##[error]Process completed with exit code 65.

@@ -1,0 +1,130 @@
+2023-04-10T06:38:05.4623530Z ##[group]Run actions/checkout@v3
+2023-04-10T06:38:05.4624150Z with:
+2023-04-10T06:38:05.4624630Z   repository: paulz/self-hosted-runner-example
+2023-04-10T06:38:05.4625370Z   token: ***
+2023-04-10T06:38:05.4625680Z   ssh-strict: true
+2023-04-10T06:38:05.4626050Z   persist-credentials: true
+2023-04-10T06:38:05.4626380Z   clean: true
+2023-04-10T06:38:05.4626670Z   fetch-depth: 1
+2023-04-10T06:38:05.4626940Z   lfs: false
+2023-04-10T06:38:05.4627220Z   submodules: false
+2023-04-10T06:38:05.4627670Z   set-safe-directory: true
+2023-04-10T06:38:05.4628000Z ##[endgroup]
+2023-04-10T06:38:07.1443730Z Syncing repository: paulz/self-hosted-runner-example
+2023-04-10T06:38:07.1446320Z ##[group]Getting Git version info
+2023-04-10T06:38:07.1447110Z Working directory is '/Users/runner/work/self-hosted-runner-example/self-hosted-runner-example'
+2023-04-10T06:38:07.1448100Z [command]/usr/local/bin/git version
+2023-04-10T06:38:07.1890930Z git version 2.40.0
+2023-04-10T06:38:07.1932120Z ##[endgroup]
+2023-04-10T06:38:07.1959720Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/f2f14133-fde4-4a6a-935a-570a9f3f9462/.gitconfig'
+2023-04-10T06:38:07.1977710Z Temporarily overriding HOME='/Users/runner/work/_temp/f2f14133-fde4-4a6a-935a-570a9f3f9462' before making global git config changes
+2023-04-10T06:38:07.1978910Z Adding repository directory to the temporary git global config as a safe directory
+2023-04-10T06:38:07.1986700Z [command]/usr/local/bin/git config --global --add safe.directory /Users/runner/work/self-hosted-runner-example/self-hosted-runner-example
+2023-04-10T06:38:07.2141620Z Deleting the contents of '/Users/runner/work/self-hosted-runner-example/self-hosted-runner-example'
+2023-04-10T06:38:07.2154430Z ##[group]Initializing the repository
+2023-04-10T06:38:07.2160110Z [command]/usr/local/bin/git init /Users/runner/work/self-hosted-runner-example/self-hosted-runner-example
+2023-04-10T06:38:07.2406570Z hint: Using 'master' as the name for the initial branch. This default branch name
+2023-04-10T06:38:07.2407740Z hint: is subject to change. To configure the initial branch name to use in all
+2023-04-10T06:38:07.2408490Z hint: of your new repositories, which will suppress this warning, call:
+2023-04-10T06:38:07.2408980Z hint: 
+2023-04-10T06:38:07.2409720Z hint: 	git config --global init.defaultBranch <name>
+2023-04-10T06:38:07.2410090Z hint: 
+2023-04-10T06:38:07.2410810Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2023-04-10T06:38:07.2411650Z hint: 'development'. The just-created branch can be renamed via this command:
+2023-04-10T06:38:07.2413160Z hint: 
+2023-04-10T06:38:07.2413580Z hint: 	git branch -m <name>
+2023-04-10T06:38:07.2446150Z Initialized empty Git repository in /Users/runner/work/self-hosted-runner-example/self-hosted-runner-example/.git/
+2023-04-10T06:38:07.2463090Z [command]/usr/local/bin/git remote add origin https://github.com/paulz/self-hosted-runner-example
+2023-04-10T06:38:07.2577470Z ##[endgroup]
+2023-04-10T06:38:07.2578390Z ##[group]Disabling automatic garbage collection
+2023-04-10T06:38:07.2586030Z [command]/usr/local/bin/git config --local gc.auto 0
+2023-04-10T06:38:07.2691360Z ##[endgroup]
+2023-04-10T06:38:07.2692360Z ##[group]Setting up auth
+2023-04-10T06:38:07.2708150Z [command]/usr/local/bin/git config --local --name-only --get-regexp core\.sshCommand
+2023-04-10T06:38:07.2818530Z [command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2023-04-10T06:38:07.4059930Z [command]/usr/local/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2023-04-10T06:38:07.4163410Z [command]/usr/local/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2023-04-10T06:38:07.5818470Z [command]/usr/local/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2023-04-10T06:38:07.6021330Z ##[endgroup]
+2023-04-10T06:38:07.6123080Z ##[group]Fetching the repository
+2023-04-10T06:38:07.6153480Z [command]/usr/local/bin/git -c protocol.version=2 fetch --no-tags --prune --progress --no-recurse-submodules --depth=1 origin +3602a100d67a130a6020e79bbf50c504629635ca:refs/remotes/origin/main
+2023-04-10T06:38:08.1707380Z remote: Enumerating objects: 36, done.        
+2023-04-10T06:38:08.1808690Z remote: Counting objects:   2% (1/36)        
+2023-04-10T06:38:08.1883810Z remote: Counting objects:   5% (2/36)        
+2023-04-10T06:38:08.1984950Z remote: Counting objects:   8% (3/36)        
+2023-04-10T06:38:08.2086030Z remote: Counting objects:  11% (4/36)        
+2023-04-10T06:38:08.2187590Z remote: Counting objects:  13% (5/36)        
+2023-04-10T06:38:08.2289180Z remote: Counting objects:  16% (6/36)        
+2023-04-10T06:38:08.2390480Z remote: Counting objects:  19% (7/36)        
+2023-04-10T06:38:08.2467300Z remote: Counting objects:  22% (8/36)        
+2023-04-10T06:38:08.2531930Z remote: Counting objects:  25% (9/36)        
+2023-04-10T06:38:08.2564720Z remote: Counting objects:  27% (10/36)        
+2023-04-10T06:38:08.2665970Z remote: Counting objects:  30% (11/36)        
+2023-04-10T06:38:08.2711680Z remote: Counting objects:  33% (12/36)        
+2023-04-10T06:38:08.2744820Z remote: Counting objects:  36% (13/36)        
+2023-04-10T06:38:08.2784970Z remote: Counting objects:  38% (14/36)        
+2023-04-10T06:38:08.2800710Z remote: Counting objects:  41% (15/36)        
+2023-04-10T06:38:08.2807360Z remote: Counting objects:  44% (16/36)        
+2023-04-10T06:38:08.2813290Z remote: Counting objects:  47% (17/36)        
+2023-04-10T06:38:08.2818410Z remote: Counting objects:  50% (18/36)        
+2023-04-10T06:38:08.2878350Z remote: Counting objects:  52% (19/36)        
+2023-04-10T06:38:08.2931610Z remote: Counting objects:  55% (20/36)        
+2023-04-10T06:38:08.2932410Z remote: Counting objects:  58% (21/36)        
+2023-04-10T06:38:08.2934970Z remote: Counting objects:  61% (22/36)        
+2023-04-10T06:38:08.2935760Z remote: Counting objects:  63% (23/36)        
+2023-04-10T06:38:08.2936550Z remote: Counting objects:  66% (24/36)        
+2023-04-10T06:38:08.2937210Z remote: Counting objects:  69% (25/36)        
+2023-04-10T06:38:08.2938020Z remote: Counting objects:  72% (26/36)        
+2023-04-10T06:38:08.2938720Z remote: Counting objects:  75% (27/36)        
+2023-04-10T06:38:08.2939360Z remote: Counting objects:  77% (28/36)        
+2023-04-10T06:38:08.2940650Z remote: Counting objects:  80% (29/36)        
+2023-04-10T06:38:08.2941690Z remote: Counting objects:  83% (30/36)        
+2023-04-10T06:38:08.2942390Z remote: Counting objects:  86% (31/36)        
+2023-04-10T06:38:08.2943040Z remote: Counting objects:  88% (32/36)        
+2023-04-10T06:38:08.2945260Z remote: Counting objects:  91% (33/36)        
+2023-04-10T06:38:08.2946100Z remote: Counting objects:  94% (34/36)        
+2023-04-10T06:38:08.2946930Z remote: Counting objects:  97% (35/36)        
+2023-04-10T06:38:08.2947700Z remote: Counting objects: 100% (36/36)        
+2023-04-10T06:38:08.2948500Z remote: Counting objects: 100% (36/36), done.        
+2023-04-10T06:38:08.2949450Z remote: Compressing objects:   3% (1/28)        
+2023-04-10T06:38:08.2950190Z remote: Compressing objects:   7% (2/28)        
+2023-04-10T06:38:08.2958490Z remote: Compressing objects:  10% (3/28)        
+2023-04-10T06:38:08.2963940Z remote: Compressing objects:  14% (4/28)        
+2023-04-10T06:38:08.2965530Z remote: Compressing objects:  17% (5/28)        
+2023-04-10T06:38:08.2966570Z remote: Compressing objects:  21% (6/28)        
+2023-04-10T06:38:08.2967280Z remote: Compressing objects:  25% (7/28)        
+2023-04-10T06:38:08.2967950Z remote: Compressing objects:  28% (8/28)        
+2023-04-10T06:38:08.2968620Z remote: Compressing objects:  32% (9/28)        
+2023-04-10T06:38:08.2969370Z remote: Compressing objects:  35% (10/28)        
+2023-04-10T06:38:08.2970310Z remote: Compressing objects:  39% (11/28)        
+2023-04-10T06:38:08.2971840Z remote: Compressing objects:  42% (12/28)        
+2023-04-10T06:38:08.2972570Z remote: Compressing objects:  46% (13/28)        
+2023-04-10T06:38:08.2975010Z remote: Compressing objects:  50% (14/28)        
+2023-04-10T06:38:08.2975890Z remote: Compressing objects:  53% (15/28)        
+2023-04-10T06:38:08.2976970Z remote: Compressing objects:  57% (16/28)        
+2023-04-10T06:38:08.2977770Z remote: Compressing objects:  60% (17/28)        
+2023-04-10T06:38:08.2978460Z remote: Compressing objects:  64% (18/28)        
+2023-04-10T06:38:08.2979280Z remote: Compressing objects:  67% (19/28)        
+2023-04-10T06:38:08.2980070Z remote: Compressing objects:  71% (20/28)        
+2023-04-10T06:38:08.2980750Z remote: Compressing objects:  75% (21/28)        
+2023-04-10T06:38:08.2987090Z remote: Compressing objects:  78% (22/28)        
+2023-04-10T06:38:08.2987890Z remote: Compressing objects:  82% (23/28)        
+2023-04-10T06:38:08.2988800Z remote: Compressing objects:  85% (24/28)        
+2023-04-10T06:38:08.2989490Z remote: Compressing objects:  89% (25/28)        
+2023-04-10T06:38:08.2990090Z remote: Compressing objects:  92% (26/28)        
+2023-04-10T06:38:08.2991570Z remote: Compressing objects:  96% (27/28)        
+2023-04-10T06:38:08.2992590Z remote: Compressing objects: 100% (28/28)        
+2023-04-10T06:38:08.2993320Z remote: Compressing objects: 100% (28/28), done.        
+2023-04-10T06:38:08.2995970Z remote: Total 36 (delta 1), reused 30 (delta 1), pack-reused 0        
+2023-04-10T06:38:08.2997230Z From https://github.com/paulz/self-hosted-runner-example
+2023-04-10T06:38:08.2998210Z  * [new ref]         3602a100d67a130a6020e79bbf50c504629635ca -> origin/main
+2023-04-10T06:38:08.3000890Z ##[endgroup]
+2023-04-10T06:38:08.3001780Z ##[group]Determining the checkout info
+2023-04-10T06:38:08.3004380Z ##[endgroup]
+2023-04-10T06:38:08.3005320Z ##[group]Checking out the ref
+2023-04-10T06:38:08.3006180Z [command]/usr/local/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2023-04-10T06:38:08.3483340Z Switched to a new branch 'main'
+2023-04-10T06:38:08.3585530Z branch 'main' set up to track 'origin/main'.
+2023-04-10T06:38:08.3609730Z ##[endgroup]
+2023-04-10T06:38:08.3651050Z [command]/usr/local/bin/git log -1 --format='%H'
+2023-04-10T06:38:08.3739750Z '3602a100d67a130a6020e79bbf50c504629635ca'

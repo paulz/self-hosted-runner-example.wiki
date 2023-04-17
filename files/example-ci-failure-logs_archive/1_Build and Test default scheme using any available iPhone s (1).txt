@@ -1,0 +1,8 @@
+2023-04-10T06:37:50.4263508Z ##[section]Starting: Prepare job build
+2023-04-10T06:37:50.4265723Z Evaluating strategy
+2023-04-10T06:37:50.4270513Z Creating job '__default'
+2023-04-10T06:37:50.4272888Z Evaluating timeout
+2023-04-10T06:37:50.4272949Z Evaluating cancel timeout
+2023-04-10T06:37:50.4272991Z Evaluating continue on error
+2023-04-10T06:37:50.4273055Z Evaluating target
+2023-04-10T06:37:50.4274613Z ##[section]Finishing: Prepare job build

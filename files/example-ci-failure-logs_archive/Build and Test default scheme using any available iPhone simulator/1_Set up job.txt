@@ -1,0 +1,26 @@
+2023-04-10T06:38:02.8696420Z Current runner version: '2.303.0'
+2023-04-10T06:38:02.8740080Z ##[group]Operating System
+2023-04-10T06:38:02.8740960Z macOS
+2023-04-10T06:38:02.8741360Z 12.6.4
+2023-04-10T06:38:02.8741690Z 21G526
+2023-04-10T06:38:02.8742220Z ##[endgroup]
+2023-04-10T06:38:02.8742740Z ##[group]Runner Image
+2023-04-10T06:38:02.8743160Z Image: macos-12
+2023-04-10T06:38:02.8743580Z Version: 20230328.1
+2023-04-10T06:38:02.8744400Z Included Software: https://github.com/actions/runner-images/blob/macOS-12/20230328.1/images/macos/macos-12-Readme.md
+2023-04-10T06:38:02.8745200Z Image Release: https://github.com/actions/runner-images/releases/tag/macOS-12%2F20230328.1
+2023-04-10T06:38:02.8745900Z ##[endgroup]
+2023-04-10T06:38:02.8746450Z ##[group]Runner Image Provisioner
+2023-04-10T06:38:02.8746870Z 2.0.139.1
+2023-04-10T06:38:02.8747340Z ##[endgroup]
+2023-04-10T06:38:02.8748260Z ##[group]GITHUB_TOKEN Permissions
+2023-04-10T06:38:02.8749020Z Contents: read
+2023-04-10T06:38:02.8749390Z Metadata: read
+2023-04-10T06:38:02.8749890Z Packages: read
+2023-04-10T06:38:02.8750890Z ##[endgroup]
+2023-04-10T06:38:02.8755970Z Secret source: Actions
+2023-04-10T06:38:02.8756850Z Prepare workflow directory
+2023-04-10T06:38:02.9892230Z Prepare all required actions
+2023-04-10T06:38:03.0152700Z Getting action download info
+2023-04-10T06:38:03.2519240Z Download action repository 'actions/checkout@v3' (SHA:8f4b7f84864484a7bf31766abe9204da3cbe65b3)
+2023-04-10T06:38:05.2328360Z Complete job name: Build and Test default scheme using any available iPhone simulator

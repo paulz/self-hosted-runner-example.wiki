@@ -8,7 +8,7 @@ We have over 4 years experience with this setup, and want to share the knowledge
 
 **Fast.** The team gets the whole machine, not sharing it with other customers.
 
-**Debuggable.** You can walk over to the machine and see what's up. Or [[Screen Share]] in.
+**Debuggable.** You can walk over to the machine and see what's up. Or [[Screen Share]] in. See [[Debug CI failures]] for am example.
 
 **Hardware connected.** When your app needs to connect to hardware, such as an iPad connected to a Bluetooth device, self-hosted runner is on your machine where you can connect anything.
 

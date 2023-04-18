@@ -1,6 +1,7 @@
 Allows developer to connect remotely to CI to debug it or set it up.
 
 See this project screen share workflow:
+
 https://github.com/paulz/self-hosted-runner-example/blob/main/.github/workflows/screen-share.yml
 
 This workflow can be used as is without any changes.
@@ -22,4 +23,5 @@ See https://dashboard.ngrok.com/get-started/setup
 4. Open Finder, press Cmd-K and paste above URL
 5. Enter password for the CI machine
 
+![screen-share-login](https://github.com/paulz/self-hosted-runner-example/wiki/images/screen-share-login.png)
 

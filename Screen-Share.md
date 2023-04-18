@@ -25,3 +25,10 @@ See https://dashboard.ngrok.com/get-started/setup
 
 ![screen-share-login](https://github.com/paulz/self-hosted-runner-example/wiki/images/screen-share-login.png)
 
+
+### Notes
+1. Workflow is triggered manually when needed
+2. It can only be triggered by collaborators
+3. Screen share requires password for CI machine account
+4. There is a 30 min timeout to give plenty of time for remote connection, if needed more run it again
+5. Only one connection supported at a time, running it again will disconnect previous session if any

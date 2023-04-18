@@ -1,28 +1,25 @@
 Allows developer to connect remotely to CI to debug it or set it up.
 
-```
-name: screen share
+See this project screen share workflow:
+https://github.com/paulz/self-hosted-runner-example/blob/main/.github/workflows/screen-share.yml
 
-on: workflow_dispatch
+This workflow can be used as is without any changes.
 
-defaults:
-  run:
-    shell: zsh --login --errexit --pipefail {0}
+### Setup
+1. Install ngrok
 
-jobs:
-  open-tunnel:
-    name: Open Screen Share Tunnel
-    timeout-minutes: 31
-    runs-on: self-hosted
-    concurrency:
-      group: one ngrok tunnel at a time
-      cancel-in-progress: true
-    steps:
-      - name: Launch ngrok on background
-        run: ngrok tcp 5900 > /dev/null &
-      - name: Show ngrok URL
-        run: curl -s http://localhost:4040/api/tunnels | jq '.tunnels[0].public_url | sub("tcp://"; "vnc://ci@")'
-      - name: Activate ngrok to keep it running for 30 minutes
-        run: sleep 1800
+`brew install ngrok`
 
-```
+2. Configure ngrok on the self hosted runner
+
+See https://dashboard.ngrok.com/get-started/setup
+
+### How to use it
+
+1. run workflow
+2. screen share job will open ngrok tunnel on a random port, like `2.tcp.ngrok.io:15237`
+3. find URL to connect in the job log, it will look like `vnc://ci@2.tcp.ngrok.io:15237`, where `ci` is a username logged in into CI runner.
+4. Open Finder, press Cmd-K and paste above URL
+5. Enter password for the CI machine
+
+

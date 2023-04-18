@@ -1,7 +1,10 @@
-https://gist.github.com/paulz/391c09b3479e669f5b619cd4acb24cce
+https://github.com/paulz/self-hosted-runner-example/blob/main/.github/workflows/update-dependencies.yml
 
 Weekly PR to update dependencies:
   - Swift Packages
+  - Ruby gems
+  - NPM packages
+  - Python packages
   - Github actions
 
 Note:

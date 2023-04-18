@@ -1,4 +1,4 @@
-Allows developer to connect remotely to CI to debug it or set it up.
+Allows developer to connect remotely to CI to debug failures or configure machine.
 
 See this project screen share workflow:
 
